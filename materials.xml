@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<materials>
+  <material name="tk_grass.png" max-speed="0.7" slowdown-time="1.0"/>
+  <material name="tk_water.png" reset="Y" water-splash="Y">
+    <sfx filename="splash.ogg" min_speed="5.00" max_speed="15.00" min_pitch="0.80" max_pitch="1.20" positional="true" rolloff="0.10"/>
+  </material>
+  <material name="tk_boost.png">
+    <zipper duration="2.5" max-speed-increase="10.0" fade-out-time="2.0" speed-gain="8.0" min-speed="-1.0"/>
+  </material>
+  <material name="tk_panel.png" shader="alphablend" backface-culling="n"/>
+  <material name="tk_flame.png" shader="additive" backface-culling="n" ignore="Y"/>
+  <material name="tk_k_beam.png" shader="additive" backface-culling="n" ignore="Y"/>
+  <material name="tk_smoke.png" shader="alphatest" backface-culling="n" ignore="Y"/>
+  <material name="tk_foliage.png" shader="alphatest" backface-culling="n" ignore="Y"/>
+  <material name="tk_neon_0.png" shader="unlit" ignore="Y"/>
+  <material name="tk_neon_1.png" shader="unlit" ignore="Y"/>
+  <material name="tk_neon_2.png" shader="unlit" ignore="Y"/>
+  <material name="tk_neon_3.png" shader="unlit" ignore="Y"/>
+  <material name="tk_neon_4.png" shader="unlit" ignore="Y"/>
+  <material name="tk_neon_5.png" shader="unlit" ignore="Y"/>
+  <material name="tk_neon_6.png" shader="unlit" ignore="Y"/>
+  <material name="tk_neon_7.png" shader="unlit" ignore="Y"/>
+  <material name="tk_neon_8.png" shader="unlit" ignore="Y"/>
+  <material name="tk_neon_9.png" shader="unlit" ignore="Y"/>
+  <material name="tk_board_0.png" shader="unlit" ignore="Y"/>
+  <material name="tk_board_1.png" shader="unlit" ignore="Y"/>
+  <material name="tk_board_2.png" shader="unlit" ignore="Y"/>
+  <material name="tk_board_3.png" shader="unlit" ignore="Y"/>
+  <material name="tk_k_eye.png" shader="unlit" ignore="Y"/>
+  <material name="tk_tako_eye.png" shader="unlit" ignore="Y"/>
+  <material name="tk_visor.png" shader="unlit" ignore="Y"/>
+  <material name="tk_k_spine.png" shader="unlit" ignore="Y"/>
+  <material name="tk_crystal.png" shader="unlit" ignore="Y"/>
+  <material name="tk_glow.png" shader="unlit" ignore="Y"/>
+  <material name="tk_railing.png" shader="alphatest" backface-culling="n"/>
+  <material name="tk_broken.png" shader="alphatest" backface-culling="n"/>
+  <material name="tk_lattice.png" shader="alphatest" backface-culling="n"/>
+  <material name="tk_roofsign_0.png" shader="alphatest" backface-culling="n"/>
+  <material name="tk_roofsign_1.png" shader="alphatest" backface-culling="n"/>
+  <material name="tk_roofsign_2.png" shader="alphatest" backface-culling="n"/>
+  <material name="tk_roofsign_3.png" shader="alphatest" backface-culling="n"/>
+  <material name="tk_roofsign_4.png" shader="alphatest" backface-culling="n"/>
+  <material name="tk_roofsign_5.png" shader="alphatest" backface-culling="n"/>
+  <material name="tk_checker.png" ignore="Y"/>
+  <material name="tk_ink.png" ignore="Y"/>
+  <material name="tk_tako.png" ignore="Y"/>
+  <material name="tk_tako_sucker.png" ignore="Y"/>
+  <material name="tk_k_scale.png" ignore="Y"/>
+  <material name="tk_k_belly.png" ignore="Y"/>
+  <material name="tk_crab.png" ignore="Y"/>
+  <material name="tk_mecha_white.png" ignore="Y"/>
+  <material name="tk_mecha_blue.png" ignore="Y"/>
+  <material name="tk_mecha_red.png" ignore="Y"/>
+  <material name="tk_warning.png" ignore="Y"/>
+  <material name="tk_city.png" ignore="Y"/>
+  <material name="tk_bay.png" ignore="Y"/>
+  <material name="tk_bill_0.png" ignore="Y"/>
+  <material name="tk_bill_1.png" ignore="Y"/>
+  <material name="tk_bill_2.png" ignore="Y"/>
+  <material name="tk_bill_3.png" ignore="Y"/>
+  <material name="tk_car_0.png" ignore="Y"/>
+  <material name="tk_car_1.png" ignore="Y"/>
+  <material name="tk_car_2.png" ignore="Y"/>
+  <material name="tk_car_3.png" ignore="Y"/>
+  <material name="tk_car_4.png" ignore="Y"/>
+  <material name="tk_car_5.png" ignore="Y"/>
+</materials>

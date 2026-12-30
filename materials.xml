@@ -11,7 +11,6 @@
   <material name="tk_flame.png" shader="additive" backface-culling="n" ignore="Y"/>
   <material name="tk_k_beam.png" shader="additive" backface-culling="n" ignore="Y"/>
   <material name="tk_smoke.png" shader="alphatest" backface-culling="n" ignore="Y"/>
-  <material name="tk_foliage.png" shader="alphatest" backface-culling="n" ignore="Y"/>
   <material name="tk_neon_0.png" shader="unlit" ignore="Y"/>
   <material name="tk_neon_1.png" shader="unlit" ignore="Y"/>
   <material name="tk_neon_2.png" shader="unlit" ignore="Y"/>
